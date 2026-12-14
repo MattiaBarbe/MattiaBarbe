@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Mattia
 
-<!--
-**MattiaBarbe/MattiaBarbe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSc student in Data Analytics & Artificial Intelligence at Politecnico di Torino,
+with a BSc in Management Engineering. Interested in data engineering,
+machine learning and applied AI.
 
-Here are some ideas to get you started:
+**Projects**
+- [PrevisStock](https://github.com/TdP-prove-finali/BarberoMattia): demand forecasting and reorder policies for a shop (Python, SQL)
+- [web-sanitizer](https://github.com/coccoalessandro/web-sanitizer): defensive HTML sanitiser with JSON audit reports (Rust, team project)
+- [Tetris-Game-ARM](https://github.com/MattiaBarbe/Tetris-Game-ARM): Tetris in ARM assembly and C
+- [Kiki's Key](https://github.com/itisrivoira/KikisKey): 2D web escape-room game (JavaScript, team project)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech**: Python · SQL · PyTorch · Spark · Rust · C · JavaScript
+
+[LinkedIn](https://linkedin.com/in/mattia-barbero)
